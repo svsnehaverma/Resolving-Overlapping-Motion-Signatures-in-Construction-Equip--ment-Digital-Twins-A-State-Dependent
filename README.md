@@ -15,6 +15,7 @@ This project aims to develop a plug-and-play device for monitoring the activity 
 
 Companion to the manuscript *Resolving Overlapping Motion Signatures in Construction Equipment Digital Twins: A State-Dependent Hierarchical Inference Approach*.
 
+- **[Open the interactive Aquila demonstration](https://svsnehaverma.github.io/AQUILA-AI-Powered-Digital-Twin-for-Construction-Sites/)** — publicly hosted on GitHub Pages.
 - [Browser demonstration and setup](docs/README.md) — standalone equipment dashboard and smartphone motion diagnostic.
 - [Download or view the HTML source](docs/index.html) — open the downloaded file in a browser for the synthetic replay, or serve the `docs` folder over HTTPS for device-motion access.
 
