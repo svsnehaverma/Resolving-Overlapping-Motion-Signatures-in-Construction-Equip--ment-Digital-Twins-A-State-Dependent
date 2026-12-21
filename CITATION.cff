@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use Aquila's reproducibility materials, please cite the accompanying manuscript and repository."
+title: "Aquila field-study reproducibility package"
+type: software
+authors:
+  - family-names: Verma
+    given-names: Sneha
+repository-code: "https://github.com/svsnehaverma/AQUILA-AI-Powered-Digital-Twin-for-Construction-Sites"
+preferred-citation:
+  type: article
+  title: "Resolving Overlapping Motion Signatures in Construction Equipment Digital Twins: A State-Dependent Hierarchical Inference Approach"
+  authors:
+    - family-names: Verma
+      given-names: Sneha
+    - family-names: Xie
+      given-names: Xiang
+    - family-names: Saif
+      given-names: Wahib
+    - family-names: Rogage
+      given-names: Kay
+    - family-names: Kassem
+      given-names: Mohamad

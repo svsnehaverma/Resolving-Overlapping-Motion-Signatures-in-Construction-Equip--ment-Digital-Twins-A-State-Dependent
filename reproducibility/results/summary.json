@@ -1,0 +1,42 @@
+{
+  "threshold_rad_s": 0.345921768209247,
+  "calibration_off_idle_balanced_accuracy": 0.9838709677419355,
+  "calibration_windows": 140,
+  "stable_fusion": {
+    "n": 122,
+    "accuracy": 0.8114754098360656,
+    "balanced_accuracy": 0.6178321678321678,
+    "macro_f1": 0.5779984721161192,
+    "off_f1": 0.0,
+    "idle_f1": 0.8067226890756303,
+    "working_f1": 0.9272727272727272
+  },
+  "stable_hierarchy": {
+    "n": 122,
+    "accuracy": 0.8770491803278688,
+    "balanced_accuracy": 0.9087412587412588,
+    "macro_f1": 0.8611481209419353,
+    "off_f1": 0.8108108108108109,
+    "idle_f1": 0.845360824742268,
+    "working_f1": 0.9272727272727272
+  },
+  "stable_labels_match_archive": true,
+  "causal_hierarchy": {
+    "n": 124,
+    "accuracy": 0.8629032258064516,
+    "balanced_accuracy": 0.8977987421383649,
+    "macro_f1": 0.8505282960728505,
+    "off_f1": 0.8108108108108109,
+    "idle_f1": 0.8316831683168316,
+    "working_f1": 0.9090909090909091
+  },
+  "causal_labels_match_archive": true,
+  "timestamp_synchronisation": {
+    "accelerometer_unique": 97023,
+    "gyroscope_unique": 97024,
+    "matched": 96919,
+    "match_rate": 0.9989280892159591,
+    "median_ms": 0.0,
+    "max_ms": 46.0
+  }
+}

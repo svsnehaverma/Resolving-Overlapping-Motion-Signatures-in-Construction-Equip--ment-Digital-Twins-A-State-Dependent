@@ -1,3 +1,21 @@
+# Aquila — research companion
+
+**Resolving Overlapping Motion Signatures in Construction Equipment Digital Twins: A State-Dependent Hierarchical Inference Approach**
+
+Smartphone-based state recognition for construction equipment, evaluated across two excavator field sessions.
+
+| Resource | Description |
+|---|---|
+| [Interactive dashboard](https://svsnehaverma.github.io/AQUILA-AI-Powered-Digital-Twin-for-Construction-Sites/) | Replay of recorded field measurements and classifier estimates |
+| [Experimental data](https://github.com/svsnehaverma/AQUILA-AI-Powered-Digital-Twin-for-Construction-Sites/releases/tag/data-v1.0.0) | Versioned, original-resolution, de-identified exports of ten recordings |
+| [Reproduce the results](reproducibility/README.md) | Tested Python script, environment, calibration and validation feature tables |
+| [Verified results](reproducibility/results/summary.json) | Stable and causal performance, benchmarks and timing statistics |
+| [Citation](CITATION.cff) | Accompanying manuscript and software metadata |
+
+**Verified results:** macro-F1 improved from 0.578 (single-stage fusion K-Means) to 0.861 (hierarchy; 87.7% accuracy) on 122 stable-state windows. Causal replay gave macro-F1 0.851 (86.3% accuracy) on 124 eligible windows. The code reproduces the exact archived prediction sequences from the public sensor recordings. This evidence is cross-session on one excavator, not a multi-site deployment evaluation.
+
+---
+
 <table align="center">
   <tr>
     <td align="center" width="10000">
@@ -21,7 +39,7 @@ Companion to *Resolving Overlapping Motion Signatures in Construction Equipment 
 
 This newly constructed research interface follows the dashboard layout presented in the manuscript. The field replay uses measured sensor summaries and archived classifier estimates from Round 2 (8 May 2025), not a synthetic scenario. It is a **recorded-data replay**, not the original production React Native/Expo application, cloud frontend, live equipment connection, or online classifier. Relative GPS positions are rounded to protect precise location. Travel, unlabelled and missing decisions are excluded from the operating-time indicators. CO2 emissions were not measured. The optional smartphone-motion view reads local browser sensors without transmitting them and does not feed the classifier.
 
-Existing scripts, model files, screenshots and generated states in this repository are historical Aquila development material, not the complete revised manuscript reproducibility package.
+Existing top-level scripts, model files, screenshots and generated states are historical Aquila development material. Use the [reproducibility package](reproducibility/README.md) for the revised manuscript's verified analysis.
 
 ## Public experimental dataset
 

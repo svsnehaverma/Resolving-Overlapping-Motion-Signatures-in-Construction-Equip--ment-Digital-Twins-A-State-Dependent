@@ -1,0 +1,9 @@
+mode,state,ground_truth_min,predicted_min
+stable,off,3.75,5.5
+stable,idle,13.75,10.5
+stable,working,13.0,14.5
+stable,working_ratio,0.48598130841121495,0.58
+continuous,off,3.75,5.5
+continuous,idle,14.0,11.25
+continuous,working,13.25,14.25
+continuous,working_ratio,0.48623853211009177,0.5588235294117647
