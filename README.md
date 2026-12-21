@@ -1,4 +1,4 @@
-# Aquila — research companion
+# Aquila -- Resolving Overlapping Motion Signatures in Construction Equipment Digital Twins: A State-Dependent Hierarchical Inference Approach
 
 **Resolving Overlapping Motion Signatures in Construction Equipment Digital Twins: A State-Dependent Hierarchical Inference Approach**
 
