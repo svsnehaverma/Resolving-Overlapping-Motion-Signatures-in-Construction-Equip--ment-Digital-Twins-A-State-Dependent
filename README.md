@@ -25,7 +25,7 @@ Smartphone-based state recognition for construction equipment, evaluated across 
 </table>
 
 
-# AI-Powered-Digital-Twin-for-Construction-Sites
+# Aquila -- Resolving Overlapping Motion Signatures in Construction Equipment Digital Twins: A State-Dependent Hierarchical Inference Approach
 This project aims to develop a plug-and-play device for monitoring the activity of construction equipment.
 
 
