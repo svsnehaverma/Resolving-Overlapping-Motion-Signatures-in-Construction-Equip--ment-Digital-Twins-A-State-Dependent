@@ -19,7 +19,7 @@ Smartphone-based state recognition for construction equipment, evaluated across 
 <table align="center">
   <tr>
     <td align="center" width="10000">
-      <img src="./Figure_5.png" width="900" height="600">
+      <img src="./Figure_5.png" width="1000" height="700">
     </td>
   </tr>
 </table>
